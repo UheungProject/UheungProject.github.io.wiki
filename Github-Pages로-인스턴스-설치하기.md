@@ -56,4 +56,5 @@
 # 설치 이후
 ## Placeholder 변경하기
 다음과 같이 표시되는 Placeholder를 변경하고 싶으시다면 7~8단계를 반복하여 편집기 창을 연 후, 70번째 줄과 80번째 줄에 있는 `placeholder="Placeholder"`값을 적절히 수정해 주세요.
+
 <img width="471" alt="s12" src="https://github.com/UheungProject/UheungProject.github.io/assets/161397402/5e29e754-d6aa-409c-9541-64e5e176003f">
