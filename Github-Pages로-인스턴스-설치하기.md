@@ -10,14 +10,14 @@
 3. 메일함으로 전송된 8자리 인증 코드를 입력합니다.
 <img width="640" alt="s3" src="https://github.com/UheungProject/UheungProject.github.io/assets/161397402/89fa0acd-53e2-4918-be18-c70eec21e554">
 
-4. 다음 화면에서 Skip personalization을 누릅니다.
+4. 하단부 중앙에 위치한 `Skip personalization`을 누릅니다.
 <img width="640" alt="s4" src="https://github.com/UheungProject/UheungProject.github.io/assets/161397402/fdf54d85-386e-4334-8d59-a5f37b882fb2">
 
 # 레포지토리 포크하기
-5. [https://github.com/UheungProject/UheungProject.github.io/fork](https://github.com/UheungProject/UheungProject.github.io/fork)를 방문한 후, 다음 사진과 같이 `Repository Name`에 [Username].github.io를 입력합니다.
+5. [https://github.com/UheungProject/UheungProject.github.io/fork](https://github.com/UheungProject/UheungProject.github.io/fork)를 방문한 후, 다음 사진과 같이 `Repository Name`에 `[Username].github.io`를 입력합니다.
 <img width="640" alt="s5" src="https://github.com/UheungProject/UheungProject.github.io/assets/161397402/0e13a180-72c3-4887-9933-81a7ea2e2dfc">
 
-예를 들어, 위 사진처럼 Yu-sik이라는 닉네임으로 가입했다면 `Yu-sik.github.io`를 입력합니다. 나중에 이 주소로 우흥! 인스턴스를 사용하실 수 있습니다.
+예를 들어, 위 사진처럼 `Yu-sik`이라는 닉네임으로 가입했다면 `Yu-sik.github.io`를 입력합니다. 나중에 이 주소로 우흥! 인스턴스를 사용하실 수 있습니다.
 
 6. 하단에 있는 Create Fork 단추를 누릅니다.
 
